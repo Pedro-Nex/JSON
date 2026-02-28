@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Testar objeto JSON com estrutura array()(Lista)</title>
+    <p>
+        <h3>Pessoa 1:</h3>
+        Nome: <span id = "nome1"></span><br>
+        Sobrenome: <span id = "sobrenome1"></span><br>
+        Nome Completo: <span id = "nomeCompleto1"></span><br>
+        <h3>Pessoa 2:</h3>
+        Nome: <span id = "nome2"></span><br>
+        Sobrenome: <span id = "sobrenome2"></span><br>
+        Nome Completo: <span id = "nomeCompleto2"></span><br>
+    </p>
+</head>
+<body>
+    <script type="text/javascript">
+        const array_lista = [
+            {nome: "Pedro",
+             sobrenome: "de Sousa Neves"
+            },
+            {
+             nome: "Mayara",
+             sobrenome: "Almeida Sena"
+            }
+        ];
+        console.log(array_lista);
+        document.getElementById("nome1").innerHTML = array_lista[0].nome;
+        document.getElementById("sobrenome1").innerHTML = array_lista[0].sobrenome;
+        document.getElementById("nomeCompleto1").innerHTML = array_lista[0].nome + " " + array_lista[0].sobrenome;
+        document.getElementById("nome2").innerHTML = array_lista[1].nome;
+        document.getElementById("sobrenome2").innerHTML = array_lista[1].sobrenome;
+        document.getElementById("nomeCompleto2").innerHTML = array_lista[1].nome + " " + array_lista[1].sobrenome;
+    </script>
+</body>
+</html>

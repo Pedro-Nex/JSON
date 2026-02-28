@@ -1,0 +1,26 @@
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Exemplo parecido em HTML (JSON)</title>
+        <h1>Dados exibidos na Tela:</h1>
+        <p>
+            Nome: <span id = "nome"></span><br>
+            Função: <span id = "funcao"></span><br>
+            Idade: <span id = "idade"></span>
+        </p>
+    </head>
+    <body>
+        <script type="text/javascript">
+            const dados = {
+                nome : "Pedro",
+                funcao : "Aluno",
+                idade : 20
+            };
+            console.log(dados);
+            document.getElementById("nome").innerHTML = dados.nome;
+            document.getElementById("funcao").innerHTML = dados.funcao;
+            document.getElementById("idade").innerHTML = dados.idade;
+        </script>
+    </body>
+    </html>

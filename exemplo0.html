@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo 01: Objeto Json</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var dados = '{"nome":"neves","funcao":"aluno","idade":20}';
+        console.log(dados);
+        var obj = JSON.parse(dados);
+        console.log(obj);
+        obj.nome = "Pedro";
+        obj.idade = 21;
+        obj.funcao = "mestre";
+        console.log(obj);
+    </script>
+</body>
+</html>
